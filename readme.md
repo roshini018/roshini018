@@ -1,19 +1,26 @@
-# 💫 About Me:
-🚀 I'm currently working on **Full-Stack Web Development and AI-powered applications**<br><br>🤝 I'm looking to collaborate on **MERN Stack, AI/ML, and Open Source Projects**<br><br>🛠️ I'm looking for help with **System Design, Cloud Computing, and Advanced Machine Learning**<br><br>🌱 I'm currently learning **Data Structures & Algorithms, Machine Learning, and Generative AI**<br><br>💬 Ask me about **Java, React, Node.js, MongoDB, Web Development, and DSA**<br><br>⚡ Fun fact: **I turn coffee into code and enjoy building projects that solve real-world problems**<br>
+Roshini Kesireddy
+Computer Science Undergraduate · Software Development & Applied AI
 
+B.Tech CSE, KITS Warangal · Class of 2027 · CGPA: 9.53/10
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/roshinireddyyy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/roshini-kesireddy-3396b92ba) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/roshinikesireddy) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@K.ROSHINI) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roshinikesireddy@gmail.com) 
+I build software that combines full-stack development, reliable backend systems, and applied machine learning. My interests include retrieval-augmented generation, codebase intelligence, and explainable ML. I enjoy turning technical concepts into practical, testable applications.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=roshini018&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=roshini018&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=roshini018&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=roshini018&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
+LinkedIn · Email
+Featured Projects
+Project	What it does
+AI FocusRoom	Collaborative AI-powered study platform with real-time study rooms, document-based RAG, and revision tools.
+DevGraph	Knowledge-graph-based codebase intelligence platform with hybrid retrieval, dependency analysis, and evidence-grounded pull request review.
+CareerAssist ML	Placement readiness and salary prediction system with cross-validation, explainable predictions, and what-if analysis.
+Mini AI Business Intelligence Assistant	Natural-language sales analytics using Gemini for intent classification and deterministic SQL queries for reliable results.
+Technical Skills
+Area	Technologies
+Languages	Java, Python, SQL, JavaScript, TypeScript
+Web Development	React, Next.js, Node.js, Express.js, FastAPI, Flask, Tailwind CSS
+AI / ML	Scikit-learn, Pandas, NumPy, RAG, embeddings, LangGraph, Gemini API
+Databases & Retrieval	PostgreSQL, Supabase, pgvector, SQLite, Neo4j, Qdrant, BM25
+Tools	Git, GitHub, Postman, VS Code
+Experience & Achievements
+- Software Development Intern — Ickon Technologies: contributed to an institute document retrieval system, developing backend functionality and integrating REST APIs.
+- Smart India Hackathon 2025 — Round 2; Technoverse 2026 — Round 2.
+- HackerRank SQL (Intermediate), Google Cloud Computing Foundations, and AWS Educate.
+Currently strengthening my Java DSA, backend engineering, and applied machine learning skills. Open to software engineering and AI/ML internship opportunities.
